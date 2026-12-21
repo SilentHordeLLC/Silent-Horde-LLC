@@ -4,7 +4,7 @@ A static React and Vite landing page for Silent Horde LLC. No server, database, 
 
 ## Edit the site
 
-- **Directory links, contact links, and brand assets:** `src/site.config.ts`. Each series has a `website` and a `related` list. Use full HTTPS URLs for websites.
+- **Directory links, contact links, and brand assets:** `src/site.config.ts`. Each series has one `website` with a label and a full HTTPS URL.
 - **Company and legal copy:** `src/components/Impressum.tsx`.
 - **Images:** `public/branding/`. Paths in the config are relative to the public site root.
 - **Search metadata and canonical URL:** `index.html`.

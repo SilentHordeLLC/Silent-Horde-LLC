@@ -20,19 +20,6 @@ export function SeriesCard({ series, index }: { series: Series; index: number })
           <a className="horde-site-link mt-3 flex min-h-10 items-center justify-between gap-2 rounded border border-[var(--line)] bg-[var(--base)] px-3 text-xs text-[var(--silver)] transition-colors hover:border-[var(--silver)] hover:text-[var(--ink)] sm:text-sm md:text-xs lg:text-sm" href={series.website.href}>
             <span className="break-all">{series.website.label}</span><ArrowUpRight size={15} className="shrink-0" aria-hidden="true" />
           </a>
-          {series.related.length > 0 && (
-            <div className="mt-4 border-t border-[var(--line)] pt-3.5">
-              <ul>
-                {series.related.map((link) => (
-                  <li key={link.href}>
-                    <a className="inline-flex min-h-8 items-center gap-1.5 text-sm text-[var(--silver)] underline-offset-4 hover:text-[var(--ink)] hover:underline" href={link.href}>
-                      {link.label}<ArrowUpRight size={13} className="shrink-0" aria-hidden="true" />
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
         </CardContent>
       </Card>
     </article>

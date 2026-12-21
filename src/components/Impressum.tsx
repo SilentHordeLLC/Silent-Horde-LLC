@@ -9,8 +9,7 @@ export function Impressum() {
           <div>
             <p className="font-semibold text-[var(--ink)]">{siteConfig.name}</p>
             <p>An Ohio Series Limited Liability Company</p>
-            <p className="mt-2">Managing Member: Lalah Warren</p>
-            <p>Location: Youngstown, Ohio, USA</p>
+            <p className="mt-2">Location: Youngstown, Ohio, USA</p>
           </div>
           <address className="not-italic">
             <p>Registered Business Address/Mailing Address: 4496 Mahoning Ave #994, Youngstown, OH 44515</p>

@@ -22,7 +22,6 @@ export function SeriesCard({ series, index }: { series: Series; index: number })
           </a>
           {series.related.length > 0 && (
             <div className="mt-4 border-t border-[var(--line)] pt-3.5">
-              <p className="horde-label mb-1 text-[var(--muted)]">Associated sites</p>
               <ul>
                 {series.related.map((link) => (
                   <li key={link.href}>

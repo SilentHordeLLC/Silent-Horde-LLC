@@ -14,10 +14,9 @@ export function SeriesCard({ series }: { series: Series }) {
           </div>
           <img src={series.image} alt={`${series.name} artwork`} className={`horde-series-image horde-series-image--${series.id} relative`} loading="lazy" decoding="async" />
         </div>
-        <CardContent className="flex flex-1 flex-col p-5 lg:p-6">
-          <CardTitle id={`${series.id}-title`} className="horde-display text-[1.4rem] font-normal leading-tight tracking-tight lg:text-[1.58rem]">{series.name}</CardTitle>
-          <p className="mb-4 mt-1.5 text-sm text-[var(--muted)]">{series.tagline}</p>
-          <a className="mt-auto flex flex-col items-start gap-1 rounded border border-[var(--line)] bg-[var(--base)] px-3 py-2.5 text-[var(--ink)] transition-colors hover:border-[var(--silver)]" href={series.website.href}>
+        <CardContent className="flex flex-1 flex-col p-5 text-center lg:p-6">
+          <CardTitle id={`${series.id}-title`} className="horde-display mb-4 text-[1.4rem] font-normal leading-tight tracking-tight lg:text-[1.58rem]">{series.name}</CardTitle>
+          <a className="mt-auto flex flex-col items-center gap-1 rounded border border-[var(--line)] bg-[var(--base)] px-3 py-2.5 text-[var(--ink)] transition-colors hover:border-[var(--silver)]" href={series.website.href}>
             <span className="inline-flex items-center gap-1.5 text-sm font-semibold tracking-[.14em]">ENTER <ArrowRight size={15} aria-hidden="true" /></span>
             <span className="max-w-full break-words text-xs text-[var(--silver)]">{series.website.label}</span>
           </a>

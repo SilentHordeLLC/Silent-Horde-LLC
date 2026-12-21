@@ -14,7 +14,7 @@ export const siteConfig = {
       id: "media",
       name: "Silent Horde Media",
       website: { label: "silenthordemedia.com", href: "https://silenthordemedia.com" },
-      image: "/branding/silent-horde-media.jpg",
+      image: "/branding/silent-horde-media.webp",
     },
     {
       id: "publishing",

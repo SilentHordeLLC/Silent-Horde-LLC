@@ -20,7 +20,7 @@ export const siteConfig = {
       id: "publishing",
       name: "Silent Horde Publishing",
       website: { label: "silenthordepublishing.com", href: "https://silenthordepublishing.com" },
-      image: "/branding/silent-horde-publishing.jpg",
+      image: "/branding/silent-horde-publishing.webp",
     },
   ],
 };

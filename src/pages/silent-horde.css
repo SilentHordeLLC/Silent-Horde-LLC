@@ -1,0 +1,96 @@
+.horde {
+  --base: #14171e;
+  --footer: #11141a;
+  --panel: #1b2029;
+  --ink: #f2f3f6;
+  --silver: #c1c8d2;
+  --muted: #a8b0bd;
+  --line: #333b48;
+  --line-bright: #606b7b;
+  color-scheme: dark;
+  background: var(--base);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+
+.horde-shell {
+  width: min(100% - 2.5rem, 71rem);
+  margin-inline: auto;
+}
+
+.horde-display {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.horde-label {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.horde-nav {
+  color: var(--silver);
+  padding-block: .75rem;
+  text-underline-offset: .35em;
+}
+
+.horde-nav:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.horde a:focus-visible {
+  outline: 2px solid var(--silver);
+  outline-offset: 4px;
+}
+
+.horde section[id], .horde footer[id] {
+  scroll-margin-top: 1rem;
+}
+
+.horde-hero {
+  background: #171a21;
+}
+
+.horde-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('/branding/gothic-arches.png') center center / cover no-repeat;
+  opacity: .52;
+}
+
+.horde-medallion {
+  box-shadow: 0 0 0 1px var(--line-bright), 0 0 0 6px #171a21, 0 0 0 7px var(--line), 0 8px 25px #090b10;
+}
+
+.horde-series-art {
+  background-color: #171b23;
+}
+
+.horde-series-image {
+  height: 76%;
+  width: auto;
+  max-width: calc(100% - 4rem);
+  object-fit: contain;
+  filter: saturate(.6);
+}
+
+.horde-series-image--solutions {
+  height: 100%;
+  max-width: 100%;
+  mask-image: radial-gradient(ellipse 55% 65% at center, black 39%, transparent 98%);
+}
+
+.horde-series-image--media {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.horde-series-image--publishing {
+  border-radius: 3px;
+  filter: grayscale(.65) brightness(.92);
+}

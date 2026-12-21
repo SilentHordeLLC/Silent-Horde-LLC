@@ -6,14 +6,14 @@ test("browse the company directory and find legal contact details", async ({ pag
   await expect(page.getByRole("img", { name: "Silent Horde LLC seal" })).toHaveJSProperty("naturalWidth", 839);
   await expect(page.getByRole("banner")).toHaveCount(0);
 
-  await page.getByRole("link", { name: "Explore the series" }).click();
+  await page.getByRole("link", { name: /Enter the Horde/i }).click();
   await expect(page).toHaveURL(/#series$/);
   const solutions = page.getByRole("article", { name: "Silent Horde Solutions" });
   const media = page.getByRole("article", { name: "Silent Horde Media" });
   const publishing = page.getByRole("article", { name: "Silent Horde Publishing" });
-  await expect(solutions.getByRole("link", { name: "silenthordesolutions.com" })).toHaveAttribute("href", "https://silenthordesolutions.com");
-  await expect(media.getByRole("link", { name: "silenthordemedia.com" })).toHaveAttribute("href", "https://silenthordemedia.com");
-  await expect(publishing.getByRole("link", { name: "silenthordepublishing.com" })).toHaveAttribute("href", "https://silenthordepublishing.com");
+  await expect(solutions.getByRole("link", { name: "ENTER silenthordesolutions.com", exact: true })).toHaveAttribute("href", "https://silenthordesolutions.com");
+  await expect(media.getByRole("link", { name: "ENTER silenthordemedia.com", exact: true })).toHaveAttribute("href", "https://silenthordemedia.com");
+  await expect(publishing.getByRole("link", { name: "ENTER silenthordepublishing.com", exact: true })).toHaveAttribute("href", "https://silenthordepublishing.com");
   await expect(page.getByRole("region", { name: "Company directory" }).getByRole("link")).toHaveCount(3);
 
   const footer = page.getByRole("contentinfo", { name: "Impressum" });

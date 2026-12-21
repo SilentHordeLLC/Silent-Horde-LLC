@@ -15,7 +15,7 @@ const Index = () => (
           <h1 id="page-title" className="horde-display text-[clamp(2.15rem,7.7vw,5.15rem)] leading-[.98] uppercase tracking-[.045em] text-[var(--ink)]">Silent Horde <span className="text-[var(--silver)]">LLC</span></h1>
           <p className="mt-4 text-sm tracking-[.035em] text-[var(--muted)] sm:text-base">An Ohio Series Limited Liability Company</p>
           <a href="#series" className="horde-label mt-7 inline-flex min-h-11 items-center justify-center gap-3 rounded border border-[var(--line-bright)] bg-[var(--base)] px-5 text-[var(--ink)] transition-colors hover:border-[var(--silver)] hover:bg-[var(--panel)]">
-            Explore the series <ArrowDown size={14} aria-hidden="true" />
+            Enter the Horde <ArrowDown size={14} aria-hidden="true" />
           </a>
         </div>
         <div className="absolute inset-x-0 bottom-0 z-10 flex items-center justify-center" aria-hidden="true"><span className="size-[7px] translate-y-1/2 rotate-45 border border-[var(--silver)] bg-[var(--base)]" /></div>
@@ -23,7 +23,7 @@ const Index = () => (
       <section className="horde-shell pb-16 pt-12 sm:pb-[4.5rem] sm:pt-14" id="series" aria-labelledby="series-title">
         <h2 id="series-title" className="horde-label mb-6 flex items-center justify-center gap-2 text-[var(--muted)]"><Diamond size={9} aria-hidden="true" /> Company directory <Diamond size={9} aria-hidden="true" /></h2>
         <div className="mx-auto grid max-w-lg gap-5 md:max-w-none md:grid-cols-3">
-          {siteConfig.series.map((series, index) => <SeriesCard key={series.id} series={series} index={index} />)}
+          {siteConfig.series.map((series) => <SeriesCard key={series.id} series={series} />)}
         </div>
       </section>
     </main>

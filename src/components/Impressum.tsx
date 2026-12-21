@@ -12,7 +12,11 @@ export function Impressum() {
             <p className="mt-2">Location: Youngstown, Ohio, USA</p>
           </div>
           <address className="not-italic">
-            <p>Registered Business Address/Mailing Address: 4496 Mahoning Ave #994, Youngstown, OH 44515</p>
+            <p>Registered Business Address/Mailing Address:</p>
+            <p className="mt-1">
+              4496 Mahoning Ave #994<br />
+              Youngstown, OH 44515
+            </p>
             <p className="mt-2">Email: <a className="text-[var(--silver)] underline underline-offset-4 hover:text-[var(--ink)]" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></p>
             <p>Phone: <a className="text-[var(--silver)] underline underline-offset-4 hover:text-[var(--ink)]" href={siteConfig.phone.href}>{siteConfig.phone.label}</a></p>
           </address>

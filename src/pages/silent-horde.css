@@ -83,15 +83,20 @@
 }
 
 .horde-series-card--solutions {
-  --series-surface: #f8fafc;
-  --series-border: #0f766e;
-  --series-title: #0f172a;
-  --series-art: #17252d;
+  --series-surface: #ffffff;
+  --series-border: #0d9488;
+  --series-title: #0f766e;
+  --series-art: var(--series-surface);
+  --series-rule: var(--series-surface);
   --series-art-accent: #14b8a6;
-  --series-button: #0e8076;
+  --series-button: #0d9488;
   --series-button-hover: #0f766e;
   --series-button-text: #ffffff;
   --series-button-hover-text: var(--series-button-text);
+}
+
+.horde-series-card--solutions .horde-series-enter {
+  text-shadow: 0 0 2px #064e3b, 0 1px #064e3b;
 }
 
 .horde-series-card--media {
@@ -121,9 +126,10 @@
 }
 
 .horde-series-image--solutions {
-  height: 100%;
-  max-width: 100%;
-  mask-image: radial-gradient(ellipse 55% 65% at center, black 39%, transparent 98%);
+  aspect-ratio: 1;
+  border: 1px solid var(--series-border);
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .horde-series-image--media {

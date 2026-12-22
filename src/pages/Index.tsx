@@ -1,4 +1,5 @@
 import { ArrowDown, Diamond } from "lucide-react";
+import { ConstructionAnnouncement } from "@/components/ConstructionAnnouncement";
 import { Impressum } from "@/components/Impressum";
 import { SeriesCard } from "@/components/SeriesCard";
 import { siteConfig } from "@/site.config";
@@ -6,6 +7,7 @@ import "./silent-horde.css";
 
 const Index = () => (
   <div className="horde min-h-screen">
+    <ConstructionAnnouncement />
     <main>
       <section className="horde-hero relative isolate overflow-hidden border-b border-[var(--line)]" aria-labelledby="page-title">
         <div className="horde-shell relative z-10 flex flex-col items-center pb-12 pt-12 text-center sm:pb-[3.7rem] sm:pt-14">

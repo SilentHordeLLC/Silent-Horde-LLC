@@ -35,8 +35,26 @@
   outline-offset: 4px;
 }
 
+.horde-announcement {
+  --announcement-gold: #e0b458;
+  position: sticky;
+  top: 0;
+  background: #321d26;
+  color: #f6efe2;
+  border-color: color-mix(in srgb, var(--announcement-gold) 45%, transparent);
+}
+
+.horde-announcement-dismiss:hover {
+  background: color-mix(in srgb, var(--announcement-gold) 15%, transparent);
+}
+
+.horde-announcement-dismiss:focus-visible {
+  outline: 2px solid var(--announcement-gold);
+  outline-offset: 2px;
+}
+
 .horde section[id], .horde footer[id] {
-  scroll-margin-top: 1rem;
+  scroll-margin-top: calc(1rem + var(--announcement-height, 0px));
 }
 
 .horde-hero {

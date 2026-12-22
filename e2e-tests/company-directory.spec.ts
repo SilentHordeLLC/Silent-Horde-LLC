@@ -16,7 +16,7 @@ test("browse the company directory and find legal contact details", async ({ pag
   await expect(publishing.getByRole("link", { name: "ENTER silenthordepublishing.com", exact: true })).toHaveAttribute("href", "https://silenthordepublishing.com");
   await expect(page.getByRole("region", { name: "Company directory" }).getByRole("link")).toHaveCount(3);
 
-  const footer = page.getByRole("contentinfo", { name: "Impressum" });
+  const footer = page.getByRole("contentinfo", { name: "Company Details" });
   await footer.scrollIntoViewIfNeeded();
   await expect(footer.getByText(/Managing Member/i)).toHaveCount(0);
   await expect(footer.getByText("Location: Youngstown, Ohio, USA")).toBeVisible();

@@ -73,8 +73,43 @@
   box-shadow: 0 0 0 1px var(--line-bright), 0 0 0 6px #171a21, 0 0 0 7px var(--line), 0 8px 25px #090b10;
 }
 
-.horde-series-art {
-  background-color: #171b23;
+.horde-series-card {
+  --series-border: #e0b458;
+  --series-title: #f6efe2;
+  --series-button-text: var(--series-title);
+  --series-button-hover-text: var(--series-border);
+  --series-art-accent: var(--series-border);
+  --series-rule: color-mix(in srgb, var(--series-border) 42%, var(--series-art));
+}
+
+.horde-series-card--solutions {
+  --series-surface: #f8fafc;
+  --series-border: #0f766e;
+  --series-title: #0f172a;
+  --series-art: #17252d;
+  --series-art-accent: #14b8a6;
+  --series-button: #0e8076;
+  --series-button-hover: #0f766e;
+  --series-button-text: #ffffff;
+  --series-button-hover-text: var(--series-button-text);
+}
+
+.horde-series-card--media {
+  --series-surface: #3d0c19;
+  --series-art: #25151d;
+  --series-button: #6e162b;
+  --series-button-hover: #4a0f1d;
+}
+
+.horde-series-card--publishing {
+  --series-surface: #230d1e;
+  --series-art: #201628;
+  --series-button: #3b1542;
+  --series-button-hover: #2e1036;
+}
+
+.horde .horde-series-enter:focus-visible {
+  outline-color: var(--series-border);
 }
 
 .horde-series-image {

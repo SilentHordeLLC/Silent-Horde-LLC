@@ -1,7 +1,7 @@
 import { ArrowDown, Diamond } from "lucide-react";
 import { ConstructionAnnouncement } from "@/components/ConstructionAnnouncement";
 import { Impressum } from "@/components/Impressum";
-import { SeriesCard } from "@/components/SeriesCard";
+import { SeriesLink } from "@/components/SeriesLink";
 import { siteConfig } from "@/site.config";
 import "./silent-horde.css";
 
@@ -23,10 +23,12 @@ const Index = () => (
         <div className="absolute inset-x-0 bottom-0 z-10 flex items-center justify-center" aria-hidden="true"><span className="size-[7px] translate-y-1/2 rotate-45 border border-[var(--silver)] bg-[var(--base)]" /></div>
       </section>
       <section className="horde-shell pb-16 pt-12 sm:pb-[4.5rem] sm:pt-14" id="series" aria-labelledby="series-title">
-        <h2 id="series-title" className="horde-label mb-6 flex items-center justify-center gap-2 text-[var(--muted)]"><Diamond size={9} aria-hidden="true" /> Company directory <Diamond size={9} aria-hidden="true" /></h2>
-        <div className="mx-auto grid max-w-lg gap-5 md:max-w-none md:grid-cols-3">
-          {siteConfig.series.map((series) => <SeriesCard key={series.id} series={series} />)}
-        </div>
+        <h2 id="series-title" className="horde-label mb-8 flex items-center justify-center gap-2 text-[var(--muted)] sm:mb-10"><Diamond size={9} aria-hidden="true" /> Company directory <Diamond size={9} aria-hidden="true" /></h2>
+        <ul className="mx-auto grid max-w-md gap-y-10 md:max-w-5xl md:grid-cols-3 md:gap-x-8 lg:gap-x-12">
+          {siteConfig.series.map((series) => (
+            <li key={series.id} className="min-w-0"><SeriesLink series={series} /></li>
+          ))}
+        </ul>
       </section>
     </main>
     <Impressum />

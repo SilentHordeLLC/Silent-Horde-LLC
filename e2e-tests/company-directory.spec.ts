@@ -8,13 +8,17 @@ test("browse the company directory and find legal contact details", async ({ pag
 
   await page.getByRole("link", { name: /Enter the Horde/i }).click();
   await expect(page).toHaveURL(/#series$/);
-  const solutions = page.getByRole("article", { name: "Silent Horde Solutions" });
-  const media = page.getByRole("article", { name: "Silent Horde Media" });
-  const publishing = page.getByRole("article", { name: "Silent Horde Publishing" });
-  await expect(solutions.getByRole("link", { name: "ENTER silenthordesolutions.com", exact: true })).toHaveAttribute("href", "https://silenthordesolutions.com");
-  await expect(media.getByRole("link", { name: "ENTER silenthordemedia.com", exact: true })).toHaveAttribute("href", "https://silenthordemedia.com");
-  await expect(publishing.getByRole("link", { name: "ENTER silenthordepublishing.com", exact: true })).toHaveAttribute("href", "https://silenthordepublishing.com");
-  await expect(page.getByRole("region", { name: "Company directory" }).getByRole("link")).toHaveCount(3);
+  const directory = page.getByRole("region", { name: "Company directory" });
+  const solutions = directory.getByRole("link", { name: "Silent Horde Solutions", exact: true });
+  const media = directory.getByRole("link", { name: "Silent Horde Media", exact: true });
+  const publishing = directory.getByRole("link", { name: "Silent Horde Publishing", exact: true });
+  await expect(solutions).toHaveAttribute("href", "https://silenthordesolutions.com");
+  await expect(media).toHaveAttribute("href", "https://silenthordemedia.com");
+  await expect(publishing).toHaveAttribute("href", "https://silenthordepublishing.com");
+  await expect(solutions).toHaveAccessibleDescription("Consulting, tools, and operational systems.");
+  await expect(media).toHaveAccessibleDescription("Digital studio, audio, visuals, and creative production.");
+  await expect(publishing).toHaveAccessibleDescription("Independent imprint for dark fantasy, poetry, and nonfiction.");
+  await expect(directory.getByRole("link")).toHaveCount(3);
 
   const footer = page.getByRole("contentinfo", { name: "Company Details" });
   await footer.scrollIntoViewIfNeeded();
